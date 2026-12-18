@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_scan"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Quét bệnh" />
+    <item
+        android:id="@+id/nav_ranking"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Xếp hạng" />
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Công cụ" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Lịch sử" />
+</menu>

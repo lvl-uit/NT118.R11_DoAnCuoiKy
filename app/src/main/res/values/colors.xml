@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Bảng màu Nông nghiệp hiện đại -->
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="bg_light">#F6F9F6</color>
+    <color name="text_primary">#1C281E</color>
+    <color name="text_secondary">#5A6B5D</color>
+
+    <!-- Màu cảnh báo mức độ lây lan / nguy hại -->
+    <color name="risk_very_high">#C62828</color>
+    <color name="risk_high">#E65100</color>
+    <color name="risk_medium">#F9A825</color>
+    <color name="risk_low">#2E7D32</color>
+</resources>

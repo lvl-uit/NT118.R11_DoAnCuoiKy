@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cho phép Camera lưu ảnh tạm vào thư mục cache của app -->
+    <cache-path name="camera_images" path="images/" />
+    <!-- Cho phép truy cập ảnh lịch sử lưu trong filesDir -->
+    <files-path name="history_images" path="history/" />
+</paths>

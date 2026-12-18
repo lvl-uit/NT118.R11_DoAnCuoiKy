@@ -1,0 +1,132 @@
+[
+  {
+    "label": "Bacterial Leaf Blight",
+    "englishName": "Bacterial Leaf Blight",
+    "vietnameseName": "Bệnh bạc lá (Cháy bìa lá)",
+    "causeType": "Vi khuẩn (Xanthomonas oryzae)",
+    "spreadRank": 2,
+    "spreadLevelLabel": "Cao",
+    "spreadRankText": "Hạng lây lan: #2 / 5 bệnh phổ biến",
+    "severityScore": 4.2,
+    "symptoms": "Vết bệnh xuất hiện ở mép lá hoặc chóp lá dạng sọc gợn sóng màu vàng xanh, sau chuyển sang vàng trắng hoặc xám trắng rồi khô cháy dần vào trong phiến lá. Sáng sớm có thể thấy giọt dịch vi khuẩn màu vàng đục.",
+    "recommendedTreatments": [
+      "Lưu ý: Đây là bệnh do vi khuẩn, thuốc trừ nấm thông thường ít có tác dụng.",
+      "Nhóm hoạt chất/chế phẩm tham khảo: Kasugamycin, hợp chất Đồng (Copper Hydroxide/Oxychloride), hoặc chế phẩm sinh học kháng khuẩn được khuyến cáo theo mùa vụ.",
+      "Nguyên tắc: Phun sớm khi bệnh mới chớm xuất hiện, tuân thủ đúng liều lượng và thời gian cách ly trên nhãn."
+    ],
+    "preventionTips": [
+      "Không bón thừa phân đạm, cân đối thêm Kali để tăng độ cứng lá.",
+      "Tránh để ruộng ngập sâu tràn bờ lây sang ruộng khác; chủ động thoát nước khi có mưa lớn, ngập úng.",
+      "Vệ sinh tàn dư rơm rạ và cỏ dại quanh bờ ruộng sau thu hoạch."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần tham khảo cán bộ BVTV địa phương trước khi phun thuốc."
+  },
+  {
+    "label": "Brown Spot",
+    "englishName": "Brown Spot",
+    "vietnameseName": "Bệnh đốm nâu (Chấm nâu)",
+    "causeType": "Nấm (Bipolaris oryzae)",
+    "spreadRank": 5,
+    "spreadLevelLabel": "Thấp - Trung bình",
+    "spreadRankText": "Hạng lây lan: #5 / 5 bệnh phổ biến",
+    "severityScore": 2.5,
+    "symptoms": "Trên lá xuất hiện nhiều chấm nhỏ màu nâu sẫm hình bầu dục hoặc tròn như hạt vừng, xung quanh thường có viền vàng nhạt. Bệnh hay gặp trên cây lúa suy yếu hoặc ruộng thiếu dinh dưỡng.",
+    "recommendedTreatments": [
+      "Nhóm hoạt chất tham khảo: Mancozeb, Propiconazole, Azoxystrobin.",
+      "Kết hợp bổ sung dinh dưỡng cân đối (Kali, Silic, vi lượng) giúp cây phục hồi nhanh.",
+      "Tuân thủ đúng liều lượng khuyến cáo và thời gian cách ly."
+    ],
+    "preventionTips": [
+      "Cải tạo đất bạc màu, nghèo dinh dưỡng; bón phân cân đối N-P-K.",
+      "Chọn giống lúa khỏe, sạch bệnh và xử lý hạt giống trước khi gieo sạ.",
+      "Quản lý nước hợp lý, không để ruộng bị khô hạn kéo dài."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần tham khảo cán bộ BVTV địa phương trước khi phun thuốc."
+  },
+  {
+    "label": "Healthy Rice Leaf",
+    "englishName": "Healthy Rice Leaf",
+    "vietnameseName": "Lá lúa khỏe mạnh",
+    "causeType": "Bình thường (Không có mầm bệnh)",
+    "spreadRank": 6,
+    "spreadLevelLabel": "Không có",
+    "spreadRankText": "Không lây lan (Lá khỏe)",
+    "severityScore": 0.0,
+    "symptoms": "Phiến lá xanh tươi đồng đều, thẳng đứng, không có vết đốm, không cháy chóp hay biến màu bất thường.",
+    "recommendedTreatments": [
+      "Chưa phát hiện dấu hiệu bệnh trên ảnh; không cần phun thuốc bảo vệ thực vật."
+    ],
+    "preventionTips": [
+      "Duy trì chế độ chăm sóc, bón phân cân đối theo từng giai đoạn sinh trưởng.",
+      "Thăm đồng định kỳ 3–5 ngày/lần, đặc biệt khi thời tiết chuyển mùa hoặc ẩm độ cao.",
+      "Giữ mực nước ruộng hợp lý và làm sạch cỏ dại bờ ruộng."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần theo dõi thực tế ngoài đồng ruộng."
+  },
+  {
+    "label": "Leaf Blast",
+    "englishName": "Leaf Blast",
+    "vietnameseName": "Bệnh đạo ôn lá",
+    "causeType": "Nấm (Magnaporthe oryzae)",
+    "spreadRank": 1,
+    "spreadLevelLabel": "Rất cao",
+    "spreadRankText": "Hạng lây lan: #1 / 5 bệnh phổ biến",
+    "severityScore": 4.8,
+    "symptoms": "Vết bệnh đặc trưng hình thoi (mắt én), hai đầu nhọn, phần giữa màu xám tro, viền nâu đậm. Khi bệnh nặng các vết liên kết làm cháy rụi từng chòm lúa (lụi đạo ôn).",
+    "recommendedTreatments": [
+      "Nhóm hoạt chất tham khảo: Tricyclazole, Isoprothiolane, Azoxystrobin, Fenoxanil (các thuốc đặc trị đạo ôn được phép sử dụng).",
+      "Phun thuốc ngay khi phát hiện vết bệnh cấp tính (vết màu xanh tái, có phấn xám), phun lặp lại sau 5–7 ngày nếu thời tiết vẫn âm u, nhiều sương.",
+      "Tuân thủ đúng liều lượng và thời gian cách ly."
+    ],
+    "preventionTips": [
+      "Ngưng bón phân đạm và không phun phân bón lá khi bệnh chớm xuất hiện.",
+      "Giữ mực nước ruộng ổn định (không để ruộng khô cạn).",
+      "Thăm đồng thường xuyên, đặc biệt ở giai đoạn đẻ nhánh rộ và làm đòng – trổ bông."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần tham khảo cán bộ BVTV địa phương trước khi phun thuốc."
+  },
+  {
+    "label": "Leaf scald",
+    "englishName": "Leaf scald",
+    "vietnameseName": "Bệnh cháy lá (Cháy chóp lá)",
+    "causeType": "Nấm (Rhynchosporium oryzae)",
+    "spreadRank": 4,
+    "spreadLevelLabel": "Trung bình",
+    "spreadRankText": "Hạng lây lan: #4 / 5 bệnh phổ biến",
+    "severityScore": 3.0,
+    "symptoms": "Vết bệnh thường bắt đầu từ chóp lá hoặc mép lá, tạo thành các dải vân đồng tâm màu nâu nhạt xen lẫn nâu sẫm như vết bỏng nước sôi, sau đó khô dần.",
+    "recommendedTreatments": [
+      "Nhóm hoạt chất tham khảo: Nhóm Triazole (Propiconazole, Difenoconazole) hoặc Strobilurin (Azoxystrobin) theo hướng dẫn BVTV.",
+      "Phun phòng trừ khi bệnh có xu hướng lan rộng vào giai đoạn làm đòng – trổ.",
+      "Dùng đúng liều lượng và đảm bảo thời gian cách ly."
+    ],
+    "preventionTips": [
+      "Bón phân cân đối, đặc biệt chú ý bổ sung đủ Lân và Kali.",
+      "Không gieo sạ quá dày để ruộng thông thoáng.",
+      "Vệ sinh tàn dư rơm rạ sau thu hoạch để giảm nguồn nấm lưu tồn."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần tham khảo cán bộ BVTV địa phương trước khi phun thuốc."
+  },
+  {
+    "label": "Sheath Blight",
+    "englishName": "Sheath Blight",
+    "vietnameseName": "Bệnh khô vằn (Đốm vằn)",
+    "causeType": "Nấm (Rhizoctonia solani)",
+    "spreadRank": 3,
+    "spreadLevelLabel": "Trung bình - Cao",
+    "spreadRankText": "Hạng lây lan: #3 / 5 bệnh phổ biến",
+    "severityScore": 3.8,
+    "symptoms": "Vết bệnh xuất hiện ở bẹ lá gần mặt nước rồi lan dần lên phiến lá, có dạng vằn da hổ (màu xám xanh hoặc trắng xám ở giữa, viền nâu sẫm rõ rệt).",
+    "recommendedTreatments": [
+      "Nhóm hoạt chất tham khảo: Hexaconazole, Validamycin, Azoxystrobin, hoặc hỗn hợp Difenoconazole + Propiconazole.",
+      "Phun tập trung vào phần thân và bẹ lá phía dưới nơi nấm phát sinh.",
+      "Tuân thủ đúng liều lượng và thời gian cách ly."
+    ],
+    "preventionTips": [
+      "Cấy/sạ mật độ vừa phải, tránh ruộng quá rậm rạp gây ẩm độ cao ở gốc lúa.",
+      "Làm sạch cỏ dại bờ ruộng và quản lý nước hợp lý (rút nước phơi ruộng đúng kỹ thuật).",
+      "Không bón thừa phân đạm ở giai đoạn cuối đẻ nhánh."
+    ],
+    "disclaimer": "Thông tin chỉ mang tính tham khảo hỗ trợ học tập/nhận diện bước đầu; cần tham khảo cán bộ BVTV địa phương trước khi phun thuốc."
+  }
+]
